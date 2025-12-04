@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SGGS Result Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>SGGS Result Generator</h2>
+
+    <label>Student Name:</label>
+    <input type="text" id="name">
+
+    <label>Roll Number:</label>
+    <input type="text" id="roll">
+
+    <h3>Enter Subject Marks</h3>
+
+    <label>Theory of Structure-1 (TOS):</label>
+    <input type="number" id="TOS">
+
+    <label>Building Material & Concrete Technology (BMCT):</label>
+    <input type="number" id="BMCT">
+
+    <label>Bridge Engineering (BE):</label>
+    <input type="number" id="BE">
+
+    <label>Hydropower Engineering (HE):</label>
+    <input type="number" id="HE">
+
+    <label>Statical Machine Learning (SML):</label>
+    <input type="number" id="SML">
+
+    <label>Geotechnical Engineering (GTE):</label>
+    <input type="number" id="GTE">
+
+    <button onclick="generateResult()">Generate Result</button>
+
+    <table id="resultTable" style="display:none;">
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="resultBody"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
